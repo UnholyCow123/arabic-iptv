@@ -4,11 +4,11 @@ Use this full grouped playlist on your TV:
 
 https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/playlist.m3u
 
-`arabic-iraq.m3u` is an identical full-playlist alias. All Iraqi and non-Iraqi entries are retained, with groups such as `Iraq | News`, `Jordan | General` and `Egypt | Entertainment`. Iraqi groups appear first. Country is taken from IPTV-org channel metadata; unmatched entries are marked International / Unclassified. Country denotes broadcaster origin, not necessarily broadcast language.
+`arabic-iraq.m3u` is an identical full-playlist alias. All Iraqi and non-Iraqi entries are retained. Groups are broad categories: News, Global, Sports, Entertainment, Movies, Series, Kids, Music, Religious, Documentary, Lifestyle and Education. General or unclassified channels appear under Global. Every entry receives one unique sequential `tvg-chno` within its playlist; daily rebuilds enforce this automatically. Numbers may change when channels or groups change.
 
 ## Playlists
 
-- `playlist.m3u` and `arabic-iraq.m3u`: full country/category grouped collection.
+- `playlist.m3u` and `arabic-iraq.m3u`: full category grouped collection.
 - `arabic-iraq-all-streams.m3u`: every unique stream URL, including alternatives.
 - `iraq-only.m3u`: optional Iraqi subset; it does not replace the full list.
 - `reviewed.m3u`: the previous broadcaster-reviewed subset. Its manifest checks are recorded in `status.json`.
@@ -23,7 +23,7 @@ Only identical complete URLs are removed from the all-streams playlist. For the 
 
 ## Daily refresh
 
-Al-Nahrain TV (النهرين) is manually retained in `Iraq | News`. Its official live page is https://www.alnahrain.com/pages/live and embeds `stream.alnahrain.tv`. The documented direct endpoint is checked daily; if unreachable, the entry is marked currently unavailable and the reason is recorded in `playlist-report.json`. Keeping this entry does not imply the stream currently works.
+Al-Nahrain TV (النهرين) is manually retained in `News`. Its official live page is https://www.alnahrain.com/pages/live and embeds `stream.alnahrain.tv`. The documented direct endpoint is checked daily; if unreachable, the entry is marked currently unavailable and the reason is recorded in `playlist-report.json`. Keeping this entry does not imply the stream currently works.
 
 GitHub Actions runs daily at 04:23 UTC and supports manual runs. It first rebuilds and checks the reviewed subset using `merge.py`, saves it as `reviewed.m3u`, then runs `update_playlists.py` to publish the full collection. Required source failures stop publication. Enable playlist refresh in your TV app too.
 

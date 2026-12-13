@@ -39,16 +39,18 @@ def quality(block):
     return (not bool(re.search(r'offline|not 24/7', block[0], re.I)), int(m.group(1)) if m else 0)
 
 def write(name, entries):
+    numbered = []
+    for number, block in enumerate(entries, 1):
+        header = re.sub(r'\s+(?:tvg-chno|channel-number)="[^"]*"', '', block[0])
+        header = re.sub(r'^(#EXTINF:[^ ,]+)', lambda match: match[1] + f' tvg-chno="{number}"', header)
+        numbered.append([header] + block[1:])
     temp = ROOT / (name + '.tmp')
-    temp.write_text('#EXTM3U\n' + '\n'.join('\n'.join(b) for b in entries) + '\n', encoding='utf-8')
+    temp.write_text('#EXTM3U\n' + '\n'.join('\n'.join(b) for b in numbered) + '\n', encoding='utf-8')
     temp.replace(ROOT / name)
 
 def main():
-    def metadata(name):
-        with urllib.request.urlopen('https://iptv-org.github.io/api/' + name + '.json', timeout=90) as response:
-            return json.load(response)
-    countries = {c['code']: c['name'] for c in metadata('countries')}
-    channel_countries = {c['id'].lower(): c.get('country') for c in metadata('channels')}
+    with urllib.request.urlopen('https://iptv-org.github.io/api/channels.json', timeout=90) as response:
+        channel_categories = {c['id'].lower(): c.get('categories', []) for c in json.load(response)}
     all_entries, iraq_entries, counts = [], [], {}
     for label, url in SOURCES.items():
         request = urllib.request.Request(url, headers={'User-Agent': 'Arabic-Iraq-playlist-updater/1.0'})
@@ -96,14 +98,26 @@ def main():
         if k not in channels or quality(b) > quality(channels[k]):
             channels[k] = b
     iraq_keys = {key(b) for b in iraq_entries}
+    def is_iraqi(block):
+        ident = attr(block[0], 'tvg-id').split('@')[0].lower()
+        return key(block) in iraq_keys or ident.endswith('.iq')
+    group_names = ['News', 'Global', 'Sports', 'Entertainment', 'Movies', 'Series', 'Kids', 'Music', 'Religious', 'Documentary', 'Lifestyle', 'Education']
     def group(block):
         ident = attr(block[0], 'tvg-id').split('@')[0].lower()
-        country = countries.get(channel_countries.get(ident), 'International / Unclassified')
-        if key(block) in iraq_keys or ident.endswith('.iq'):
-            country = 'Iraq'
-        category = attr(block[0], 'group-title') or 'General'
-        category = ' / '.join(sorted(set(category.split(';'))))
-        label = country + ' | ' + category
+        categories = set(re.split(r'[;|/]', attr(block[0], 'group-title').lower()))
+        categories = {c.strip() for c in categories} | set(channel_categories.get(ident, []))
+        label = 'Global'
+        for candidate, aliases in [
+            ('Kids', {'kids', 'animation'}), ('Sports', {'sports', 'outdoor'}),
+            ('News', {'news', 'business'}), ('Religious', {'religious'}),
+            ('Movies', {'movies', 'classic'}), ('Series', {'series'}),
+            ('Music', {'music'}), ('Documentary', {'documentary', 'science', 'travel'}),
+            ('Lifestyle', {'lifestyle', 'cooking', 'shop', 'relax', 'auto'}),
+            ('Education', {'education', 'culture'}),
+            ('Entertainment', {'entertainment', 'comedy'})]:
+            if categories & aliases:
+                label = candidate
+                break
         header = re.sub(r'\s+group-title="[^"]*"', '', block[0])
         split = re.search(r',(?=(?:[^"]*"[^"]*")*[^"]*$)', header)
         if split is None:
@@ -112,15 +126,15 @@ def main():
         return [header[:pos] + ' group-title="' + label + '"' + header[pos:]] + block[1:]
     def order(block):
         label = attr(block[0], 'group-title')
-        return (not label.startswith('Iraq | '), label.casefold(), key(block))
+        return (group_names.index(label), key(block))
     ordered = sorted((group(b) for b in channels.values()), key=order)
     write('arabic-iraq.m3u', ordered)
     write('playlist.m3u', ordered)
     write('arabic-iraq-all-streams.m3u', sorted((group(b) for b in unique_urls.values()), key=order))
-    write('iraq-only.m3u', [b for b in ordered if attr(b[0], 'group-title').startswith('Iraq | ')])
+    write('iraq-only.m3u', [b for b in ordered if is_iraqi(b)])
     report = dict(updated_utc=datetime.now(timezone.utc).isoformat(), sources=counts,
                   total_entries=len(all_entries), unique_streams=len(unique_urls),
-                  unique_channels=len(channels), iraqi_channels=sum(attr(b[0], 'group-title').startswith('Iraq | ') for b in ordered),
+                  unique_channels=len(channels), iraqi_channels=sum(is_iraqi(b) for b in ordered),
                   groups=sorted({attr(b[0], 'group-title') for b in ordered}),
                   exact_url_duplicates_removed=len(all_entries)-len(unique_urls),
                   alternate_streams=len(unique_urls)-len(channels),

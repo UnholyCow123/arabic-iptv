@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T19:31:23.248955+00:00",
+  "updated_utc": "2026-12-13T19:34:30.967686+00:00",
   "channels_and_variants": 36,
   "streams": 44,
   "iraqi_channels_and_variants": 23,
@@ -142,7 +142,7 @@
       "name": "Alghadeer TV",
       "country": "Iraq",
       "url": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
-      "health": "http_404",
+      "health": "manifest_ok",
       "official_page": "http://alghadeertv.net/"
     },
     {
@@ -230,7 +230,7 @@
       "name": "Samarra TV",
       "country": "Iraq",
       "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
-      "health": "not_hls",
+      "health": "manifest_ok",
       "official_page": "http://www.samarra.tv/"
     },
     {
