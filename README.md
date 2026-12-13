@@ -1,5 +1,19 @@
 # Arabic and Iraqi broadcaster playlist
 
+## Full community playlists
+
+These additional playlists combine IPTV-org Arabic, Jordan, Arab-region and Iraq lists with Iraqi entries from Free-TV. They refresh in the same daily GitHub Actions job:
+
+- [Arabic and Iraqi channels](https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/arabic-iraq.m3u): one preferred stream per channel, with Iraqi channels first.
+- [Iraq only](https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/iraq-only.m3u): includes Kurdish and other Iraqi broadcasts.
+- [All unique streams](https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/arabic-iraq-all-streams.m3u): retains alternate URLs and variants.
+
+These are community candidates, without the origin review applied to `playlist.m3u` below. Playback is not tested. `playlist-report.json` records source and output counts. Run `python update_playlists.py` to rebuild them; download failures leave existing playlists unchanged.
+
+The channel list groups upstream IDs without their `@` variant suffix and chooses the highest advertised resolution, preferring entries not marked offline or intermittent. Entries without an ID use a normalized name, which can conflate similar names. The all-streams file removes only identical complete URLs and preserves alternatives. Neither selection method establishes stream availability.
+
+## Reviewed playlist
+
 Add this URL to Tiviate as an M3U playlist:
 
 https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/playlist.m3u
