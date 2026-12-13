@@ -29,12 +29,10 @@ def attr(line, name):
     return m.group(1) if m else ''
 
 def key(block):
-    ident = attr(block[0], 'tvg-id').split('@')[0].lower()
+    ident = attr(block[0], 'tvg-id').lower()
     if ident:
         return ident
-    name = block[0].split(',', 1)[-1].lower()
-    name = re.sub(r'\([^)]*\)|\[[^]]*\]|\b(?:uhd|fhd|hd|sd|4k)\b', '', name)
-    return re.sub(r'[^\w]', '', name)
+    return block[-1]  # Similar names are not reliable duplicate evidence.
 
 def quality(block):
     m = re.search(r'(\d{3,4})p', block[0])
@@ -46,6 +44,11 @@ def write(name, entries):
     temp.replace(ROOT / name)
 
 def main():
+    def metadata(name):
+        with urllib.request.urlopen('https://iptv-org.github.io/api/' + name + '.json', timeout=90) as response:
+            return json.load(response)
+    countries = {c['code']: c['name'] for c in metadata('countries')}
+    channel_countries = {c['id'].lower(): c.get('country') for c in metadata('channels')}
     all_entries, iraq_entries, counts = [], [], {}
     for label, url in SOURCES.items():
         request = urllib.request.Request(url, headers={'User-Agent': 'Arabic-Iraq-playlist-updater/1.0'})
@@ -62,6 +65,11 @@ def main():
         all_entries.extend(entries)
         if label in ('Iraq', 'Free-TV Iraqi entries'):
             iraq_entries.extend(entries)
+    reviewed = ROOT / 'reviewed.m3u'
+    if reviewed.exists():
+        entries = list(parse(reviewed.read_text(encoding='utf-8-sig')))
+        counts['Reviewed broadcaster streams'] = len(entries)
+        all_entries.extend(entries)
     unique_urls = {}
     for b in all_entries:
         unique_urls.setdefault(b[-1], b)
@@ -71,13 +79,34 @@ def main():
         if k not in channels or quality(b) > quality(channels[k]):
             channels[k] = b
     iraq_keys = {key(b) for b in iraq_entries}
-    ordered = sorted(channels.values(), key=lambda b: (key(b) not in iraq_keys, key(b)))
+    def group(block):
+        ident = attr(block[0], 'tvg-id').split('@')[0].lower()
+        country = countries.get(channel_countries.get(ident), 'International / Unclassified')
+        if key(block) in iraq_keys or ident.endswith('.iq'):
+            country = 'Iraq'
+        category = attr(block[0], 'group-title') or 'General'
+        category = ' / '.join(sorted(set(category.split(';'))))
+        label = country + ' | ' + category
+        header = re.sub(r'\s+group-title="[^"]*"', '', block[0])
+        split = re.search(r',(?=(?:[^"]*"[^"]*")*[^"]*$)', header)
+        if split is None:
+            raise ValueError('Missing channel name separator')
+        pos = split.start()
+        return [header[:pos] + ' group-title="' + label + '"' + header[pos:]] + block[1:]
+    def order(block):
+        label = attr(block[0], 'group-title')
+        return (not label.startswith('Iraq | '), label.casefold(), key(block))
+    ordered = sorted((group(b) for b in channels.values()), key=order)
     write('arabic-iraq.m3u', ordered)
-    write('arabic-iraq-all-streams.m3u', sorted(unique_urls.values(), key=key))
-    write('iraq-only.m3u', [b for b in ordered if key(b) in iraq_keys])
+    write('playlist.m3u', ordered)
+    write('arabic-iraq-all-streams.m3u', sorted((group(b) for b in unique_urls.values()), key=order))
+    write('iraq-only.m3u', [b for b in ordered if attr(b[0], 'group-title').startswith('Iraq | ')])
     report = dict(updated_utc=datetime.now(timezone.utc).isoformat(), sources=counts,
                   total_entries=len(all_entries), unique_streams=len(unique_urls),
-                  unique_channels=len(channels), iraqi_channels=sum(key(b) in iraq_keys for b in ordered),
+                  unique_channels=len(channels), iraqi_channels=sum(attr(b[0], 'group-title').startswith('Iraq | ') for b in ordered),
+                  groups=sorted({attr(b[0], 'group-title') for b in ordered}),
+                  exact_url_duplicates_removed=len(all_entries)-len(unique_urls),
+                  alternate_streams=len(unique_urls)-len(channels),
                   duplicates_removed=len(all_entries)-len(channels),
                   playback_tested=False)
     (ROOT / 'playlist-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
