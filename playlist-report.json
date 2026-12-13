@@ -1,17 +1,18 @@
 {
-  "updated_utc": "2026-12-13T19:10:37.080412+00:00",
+  "updated_utc": "2026-12-13T19:26:12.925648+00:00",
   "sources": {
     "Arabic": 371,
     "Jordan": 20,
     "Arab region": 542,
     "Iraq": 58,
     "Free-TV Iraqi entries": 14,
-    "Reviewed broadcaster streams": 44
+    "Reviewed broadcaster streams": 44,
+    "Al-Nahrain manual addition": 1
   },
-  "total_entries": 1049,
-  "unique_streams": 625,
-  "unique_channels": 611,
-  "iraqi_channels": 71,
+  "total_entries": 1050,
+  "unique_streams": 626,
+  "unique_channels": 612,
+  "iraqi_channels": 72,
   "groups": [
     "Algeria | Entertainment",
     "Algeria | General",
@@ -264,6 +265,7 @@
   ],
   "exact_url_duplicates_removed": 424,
   "alternate_streams": 14,
+  "alnahrain_stream_status": "unavailable: <urlopen error [WinError 10061] Der kunne ikke oprettes forbindelse, fordi destinationscomputeren aktivt n\u00e6gtede det>",
   "duplicates_removed": 438,
   "playback_tested": false
 }
