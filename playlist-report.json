@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T19:56:32.985874+00:00",
+  "updated_utc": "2026-12-13T19:57:46.232727+00:00",
   "sources": {
     "Arabic": 371,
     "Jordan": 20,
@@ -29,7 +29,7 @@
   ],
   "exact_url_duplicates_removed": 424,
   "alternate_streams": 14,
-  "alnahrain_stream_status": "unavailable: <urlopen error [WinError 10061] Der kunne ikke oprettes forbindelse, fordi destinationscomputeren aktivt n\u00e6gtede det>",
+  "alnahrain_stream_status": "unavailable: <urlopen error [Errno 111] Connection refused>",
   "duplicates_removed": 438,
   "playback_tested": false
 }
