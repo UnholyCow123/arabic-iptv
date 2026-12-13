@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - merge.py
+      - update_playlists.py
       - sources.json
       - .github/workflows/update.yml
 
@@ -42,11 +43,13 @@ jobs:
           assert status['streams'] == len(entries)
           assert status['iraqi_channels_and_variants'] >= 20
           PY
+      - name: Build full Arabic and Iraqi playlists
+        run: python update_playlists.py
       - name: Commit refreshed playlist and checks
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add playlist.m3u status.json
+          git add playlist.m3u status.json arabic-iraq.m3u arabic-iraq-all-streams.m3u iraq-only.m3u playlist-report.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update reviewed broadcaster playlist'
             git push

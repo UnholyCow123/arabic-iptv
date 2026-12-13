@@ -1,0 +1,16 @@
+{
+  "updated_utc": "2026-12-13T18:55:25.545093+00:00",
+  "sources": {
+    "Arabic": 371,
+    "Jordan": 20,
+    "Arab region": 542,
+    "Iraq": 58,
+    "Free-TV Iraqi entries": 14
+  },
+  "total_entries": 1005,
+  "unique_streams": 609,
+  "unique_channels": 581,
+  "iraqi_channels": 64,
+  "duplicates_removed": 424,
+  "playback_tested": false
+}
