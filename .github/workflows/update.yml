@@ -8,6 +8,8 @@ on:
     paths:
       - merge.py
       - update_playlists.py
+      - favorite-numbers.json
+      - channel-numbers.json
       - sources.json
       - .github/workflows/update.yml
 
