@@ -1,0 +1,982 @@
+[
+  {
+    "id": "7Sky.iq",
+    "name": "7 Sky",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ABNsat.iq",
+    "name": "ABNsat",
+    "website": "https://www.abnturkey.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AfaqTV.iq",
+    "name": "Afaq TV",
+    "website": "https://www.afaq.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AfarinBaxcha.iq",
+    "name": "Afarin Baxcha",
+    "website": "https://afarin.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AfarinTV.iq",
+    "name": "Afarin TV",
+    "website": "https://afarin.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlabbassiaTV.iq",
+    "name": "Alabbassia TV",
+    "website": "https://alabbassia.com",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlahadTV.iq",
+    "name": "Alahad TV",
+    "website": "https://alahad.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlAimmaTV.iq",
+    "name": "Al-Aimma TV",
+    "website": "https://alaimma.tv/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlawlaTV.iq",
+    "name": "Alawla TV",
+    "website": "https://alawla.tv/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlAyyamTV.iq",
+    "name": "Al Ayyam TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlBaghdadia1.iq",
+    "name": "Al-Baghdadia 1",
+    "website": "https://albaghdadiatv.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlBaghdadia2.iq",
+    "name": "Al-Baghdadia 2",
+    "website": "https://albaghdadiatv.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlDiwaniyah.iq",
+    "name": "Al Diwaniyah",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlebaaTV.iq",
+    "name": "Alebaa TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlEshraqTV.iq",
+    "name": "Al Eshraq TV",
+    "website": "https://aleshraqtv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlEtejah.iq",
+    "name": "Al-Etejah",
+    "website": "http://www.aletejahtv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlEtejahSatelliteChannel.iq",
+    "name": "Al-Etejah Satellite Channel",
+    "website": "http://www.aletejahtv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlFallujahTV.iq",
+    "name": "Al Fallujah TV",
+    "website": "http://www.alfallujah.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlForatTV.iq",
+    "name": "Al Forat TV",
+    "website": "https://alforatnews.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlghadeerTV.iq",
+    "name": "Alghadeer TV",
+    "website": "http://alghadeertv.net/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlIraqia.iq",
+    "name": "Al Iraqia",
+    "website": "http://imn.iq/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlIraqiaKurdish.iq",
+    "name": "Al Iraqia Kurdish",
+    "website": "http://imn.iq/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlIraqiaNews.iq",
+    "name": "Al Iraqia News",
+    "website": "http://imn.iq/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlIraqiaSport.iq",
+    "name": "Al Iraqia Sport",
+    "website": "http://imn.iq/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlJanoubTV.iq",
+    "name": "Al Janoub TV",
+    "website": "https://aljanoub.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlJawadainTV.iq",
+    "name": "Al-Jawadain TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlkafeelBetweenthetwoholyshrines.iq",
+    "name": "Alkafeel: Between the two holy shrines",
+    "website": "https://alkafeel.net/?lang=en",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlkafeelTheentranceoftheholysanctuary.iq",
+    "name": "Alkafeel: The entrance of the holy sanctuary",
+    "website": "https://alkafeel.net/?lang=en",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlkafeelTheHolyTomb.iq",
+    "name": "Alkafeel: The Holy Tomb",
+    "website": "https://alkafeel.net/?lang=en",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlkafeelThewindowofAlKafeel.iq",
+    "name": "Alkafeel: The window of Al-Kafeel",
+    "website": "https://alkafeel.net/?lang=en",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlKomailSatelliteChannel.iq",
+    "name": "AlKomail Satellite Channel",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlMasarAlOulaSatelliteChannel.iq",
+    "name": "Al-Masar Al-Oula Satellite Channel",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlMawsleyaTV.iq",
+    "name": "Al Mawsleya TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlNaeemTV.iq",
+    "name": "Al-Naeem TV",
+    "website": "https://www.alnaeem-tv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlNujabaTV.iq",
+    "name": "Al-Nujaba TV",
+    "website": "http://www.alnujaba-news.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Alquran.iq",
+    "name": "Alquran",
+    "website": "https://www.karbala-tv.iq/quran/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlRabiaaTV.iq",
+    "name": "Al Rabiaa TV",
+    "website": "https://www.alrabiaa.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlRasheedTV.iq",
+    "name": "Al Rasheed TV",
+    "website": "https://www.alrasheedmedia.com/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "AlSalamTV.iq",
+    "name": "Al Salam TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlshaaerTV.iq",
+    "name": "Alshaaer TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlSharqiya.iq",
+    "name": "Al Sharqiya",
+    "website": "http://www.alsharqiya.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AlSharqiyaNews.iq",
+    "name": "Al Sharqiya News",
+    "website": "http://www.alsharqiya.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Alsumaria.iq",
+    "name": "Alsumaria",
+    "website": "https://www.alsumaria.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AltaleaaTV.iq",
+    "name": "Altaleaa TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AmozhgaryTV.iq",
+    "name": "Amozhgary TV",
+    "website": "https://www.amozhgary.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AnbarTVChannel.iq",
+    "name": "Anbar TV Channel",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AnwarTV2.iq",
+    "name": "Anwar TV2",
+    "website": "https://anwartv2.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AvaEntertainment.iq",
+    "name": "Ava Entertainment",
+    "website": "http://www.avaentertainment.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AVAMedia.iq",
+    "name": "AVA Media",
+    "website": "https://ava.news/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "AvarTV.iq",
+    "name": "Avar TV",
+    "website": "https://avartv.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "BabylonTV.iq",
+    "name": "Babylon TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "BangawazTV.iq",
+    "name": "Bangawaz TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "BayyinatTV.iq",
+    "name": "Bayyinat TV",
+    "website": "http://www.bayyinat.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "BeitolAbbasTVChannel.iq",
+    "name": "BeitolAbbas TV Channel",
+    "website": "http://beitolabbas.tv/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "BeladiSatelliteTV.iq",
+    "name": "Beladi Satellite TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Channel8.iq",
+    "name": "Channel8",
+    "website": "https://channel8.com/english/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "CihanTV.iq",
+    "name": "Cihan TV",
+    "website": "http://cihan.com/en/our-companies/media",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "DijlahTarab.iq",
+    "name": "Dijlah Tarab",
+    "website": "https://www.dijlah.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "DijlahTV.iq",
+    "name": "Dijlah TV",
+    "website": "http://www.dijlah.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "DijlahZaman.iq",
+    "name": "Dijlah Zaman",
+    "website": "https://www.dijlah.tv/index.php?page=pages&id=tarab",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "DiwanTV.iq",
+    "name": "Diwan TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "DuaTV.iq",
+    "name": "Dua TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "EmanTv.iq",
+    "name": "EmanTv",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "FarmodaTV.iq",
+    "name": "FarmodaTV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "GaliKurdistan.iq",
+    "name": "Gali Kurdistan",
+    "website": "https://www.gksat.tv/live.aspx",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "GKChannel.iq",
+    "name": "GK Channel",
+    "website": "https://www.gksat.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV1.iq",
+    "name": "Hadi TV 1",
+    "website": "https://en.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV2.iq",
+    "name": "Hadi TV 2",
+    "website": "https://en.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV3.iq",
+    "name": "Hadi TV 3",
+    "website": "https://az.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV4.iq",
+    "name": "Hadi TV 4",
+    "website": "https://fa.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV5.iq",
+    "name": "Hadi TV 5",
+    "website": "https://ha.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV6.iq",
+    "name": "Hadi TV 6",
+    "website": "https://en.haditv.co.uk/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HadiTV7.iq",
+    "name": "Hadi TV 7",
+    "website": "https://ku.haditv.co.uk/live/HQ",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "HonaBaghdadTV.iq",
+    "name": "Hona Baghdad TV",
+    "website": "http://honabaghdad.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamAliTV.iq",
+    "name": "Imam Ali TV",
+    "website": "https://www.imamali.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamAsrTV.iq",
+    "name": "Imam Asr TV",
+    "website": "http://www.imamasrtv.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamHusseinTV2.iq",
+    "name": "Imam Hussein TV 2",
+    "website": "https://imamhussein2.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamHusseinTV3.iq",
+    "name": "Imam Hussein TV 3",
+    "website": "https://imamhussein3.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamHusseinTV4.iq",
+    "name": "Imam Hussein TV 4",
+    "website": "https://imamhussein4.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamHusseinTV5.iq",
+    "name": "Imam Hussein TV 5",
+    "website": "http://imamhussein.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ImamHusseinTV6.iq",
+    "name": "Imam Hussein TV 6",
+    "website": "http://imamhussein.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "INews.iq",
+    "name": "I News",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Iraq24.iq",
+    "name": "Iraq 24",
+    "website": "https://iraq24hd.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "IraqEducationalSat.iq",
+    "name": "Iraq Educational Sat",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "IraqFuture.iq",
+    "name": "Iraq Future",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "IraqKids.iq",
+    "name": "Iraq Kids",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "IraqNow.iq",
+    "name": "Iraq Now",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "IshtarTV.iq",
+    "name": "Ishtar TV",
+    "website": "https://www.ishtartv.com/en/about.html",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "KalimatTVChannel.iq",
+    "name": "Kalimat TV Channel",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KarbalaDocumentary.iq",
+    "name": "Karbala Documentary",
+    "website": "https://www.karbala-tv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KarbalaSatelliteChannel.iq",
+    "name": "Karbala Satellite Channel",
+    "website": "https://www.karbala-tv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KarbalaTV.iq",
+    "name": "Karbala TV",
+    "website": "https://www.karbala-tv.iq/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KirkukTV.iq",
+    "name": "Kirkuk TV",
+    "website": "https://kirkuktv.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KNNChannel.iq",
+    "name": "KNN Channel",
+    "website": "https://www.knnc.net/live1.aspx",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KorekTV.iq",
+    "name": "Korek TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdChannel.iq",
+    "name": "Kurd Channel",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Kurdistan24.iq",
+    "name": "Kurdistan 24",
+    "website": "https://www.kurdistan24.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdistanTV.iq",
+    "name": "Kurdistan TV",
+    "website": "https://kurdistantv.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdMaxKurmanci.iq",
+    "name": "KurdMax Kurmanci",
+    "website": "https://www.kurdmax.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdMaxMusic.iq",
+    "name": "KurdMax Music",
+    "website": "https://www.kurdmax.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdMaxShow.iq",
+    "name": "KurdMax Show",
+    "website": "https://www.kurdmax.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdMaxSorani.iq",
+    "name": "KurdMax Sorani",
+    "website": "https://www.kurdmax.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Kurdsat.iq",
+    "name": "Kurdsat",
+    "website": "https://www.kurdsat.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "KurdsatNews.iq",
+    "name": "Kurdsat News",
+    "website": "https://www.kurdsatnews.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "MahdawiounTV.iq",
+    "name": "MahdawiounTV",
+    "website": "https://mahdawioun.tv/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "ManuChat.iq",
+    "name": "Manu Chat",
+    "website": "http://www.manuchat.net/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "MarjaeyatTVArabic.iq",
+    "name": "Marjaeyat TV Arabic",
+    "website": "https://marjaeyattv.com/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "MarjaeyatTVEnglish.iq",
+    "name": "Marjaeyat TV English",
+    "website": "https://marjaeyattv.com/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "MarjaeyatTVPersian.iq",
+    "name": "Marjaeyat TV Persian",
+    "website": "https://marjaeyat.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "MBCIraq.iq",
+    "name": "MBC Iraq",
+    "website": "https://www.mbc.net/channels/mbc-iraq",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "Mixkurdy.iq",
+    "name": "Mixkurdy",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NetTV.iq",
+    "name": "Net TV",
+    "website": "https://www.netkurd.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRT.iq",
+    "name": "NRT",
+    "website": "https://www.nrttv.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRT2.iq",
+    "name": "NRT 2",
+    "website": "https://www.nrttv.com/nrt2/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRT3Kids.iq",
+    "name": "NRT 3 Kids",
+    "website": "https://www.nrttv.com/nrt2/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRT4.iq",
+    "name": "NRT 4",
+    "website": "https://www.nrttv.com/nrt2/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRTSport.iq",
+    "name": "NRT Sport",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NRTTV.iq",
+    "name": "NRT TV",
+    "website": "https://www.nrttv.com/nrt2/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NUBARPlusPlus.iq",
+    "name": "NUBAR Plus +",
+    "website": "http://www.nubar.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "NUBARtv.iq",
+    "name": "NUBAR tv",
+    "website": "https://www.nubar.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ParwardayiTV.iq",
+    "name": "Parwardayi TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "PayamTV.iq",
+    "name": "Payam TV",
+    "website": "https://www.peyam.net/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "QTV.iq",
+    "name": "QTV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "QuranTV.iq",
+    "name": "Quran TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "RudawTV.iq",
+    "name": "Rudaw TV",
+    "website": "https://rudaw.net/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "SalahalddinTV.iq",
+    "name": "Salahalddin TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "SamarraTV.iq",
+    "name": "Samarra TV",
+    "website": "http://www.samarra.tv/",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "ShababSport1.iq",
+    "name": "Shabab Sport 1",
+    "website": "http://shababsport.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ShamsTV.iq",
+    "name": "Shams TV",
+    "website": "https://shams.tv",
+    "included": true,
+    "reason": "Reviewed direct stream"
+  },
+  {
+    "id": "ShihabTV.iq",
+    "name": "Shihab TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "SpedaChannel.iq",
+    "name": "Speda Channel",
+    "website": "http://www.speda.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "SpedaDrama.iq",
+    "name": "Speda Drama",
+    "website": "https://www.speda.net/tv2/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "SpedaTV.iq",
+    "name": "Speda TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "SPITV.iq",
+    "name": "SPI TV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "TishkTV.iq",
+    "name": "Tishk TV",
+    "website": "https://www.tishktv.tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "TurkmeneliTV.iq",
+    "name": "Turkmeneli TV",
+    "website": "http://www.turkmenelitv.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "UTV.iq",
+    "name": "UTV",
+    "website": null,
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "WaarTV.iq",
+    "name": "Waar TV",
+    "website": "https://waarmedia.com/tv/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "WTV.iq",
+    "name": "W.TV",
+    "website": "https://www.wtv-watan.com/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  },
+  {
+    "id": "ZagrosTV.iq",
+    "name": "Zagros TV",
+    "website": "https://www.zagrosnews.net/",
+    "included": false,
+    "reason": "No reviewed permanent direct stream verified"
+  }
+]

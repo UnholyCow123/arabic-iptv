@@ -1,0 +1,420 @@
+{
+  "updated_utc": "2026-12-13T18:42:15.734837+00:00",
+  "channels_and_variants": 36,
+  "streams": 44,
+  "iraqi_channels_and_variants": 23,
+  "duplicate_urls_removed": 94,
+  "sources": {
+    "https://iptv-org.github.io/iptv/regions/arab.m3u": "ok",
+    "https://iptv-org.github.io/iptv/languages/ara.m3u": "ok",
+    "https://iptv-org.github.io/iptv/countries/iq.m3u": "ok",
+    "https://iptv-org.github.io/iptv/countries/jo.m3u": "ok",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u": "ok",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ae.m3u": "ok",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/iq.m3u": "ok",
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8": "ok"
+  },
+  "id_conflicts": [],
+  "unapproved_iraqi_candidate_ids": [
+    "ABNsat.iq@SD",
+    "AVAMedia.iq@HD",
+    "AfaqTV.iq@SD",
+    "AfarinBaxcha.iq@SD",
+    "AfarinTV.iq@SD",
+    "AlJanoubTV.iq@SD",
+    "AlJawadainTV.iq@SD",
+    "AlNaeemTV.iq@SD",
+    "AlSharqiya.iq@SD",
+    "AlSharqiyaNews.iq@SD",
+    "Alquran.iq@SD",
+    "AmozhgaryTV.iq@SD",
+    "AnwarTV2.iq@SD",
+    "AvarTV.iq@HD",
+    "DijlahTV.iq@SD",
+    "EmanTv.iq@HD",
+    "FarmodaTV.iq@HD",
+    "INews.iq@SD",
+    "ImamHusseinTV1.iq@SD",
+    "ImamHusseinTV2.iq@SD",
+    "ImamHusseinTV3.iq@SD",
+    "ImamHusseinTV4.iq@SD",
+    "ImamHusseinTV5.iq@SD",
+    "ImamHusseinTV6.iq@SD",
+    "IraqFuture.iq@SD",
+    "KarbalaDocumentary.iq@HD",
+    "KurdChannel.iq@SD",
+    "Kurdistan24.iq@SD",
+    "KurdistanTV.iq@SD",
+    "Kurdsat.iq@SD",
+    "KurdsatNews.iq@SD",
+    "MBCIraq.iq@SD",
+    "MarjaeyatTVPersian.iq@SD",
+    "Mixkurdy.iq@HD",
+    "NRTSport.iq@HD",
+    "NRTTV.iq@SD",
+    "UTV.iq@SD",
+    "WaarTV.iq@SD",
+    "ZagrosTV.iq@SD"
+  ],
+  "streams_detail": [
+    {
+      "id": "AlAimmaTV.iq@SD",
+      "name": "Al-Aimma TV",
+      "country": "Iraq",
+      "url": "https://alaimma.tv/live/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://alaimma.tv/"
+    },
+    {
+      "id": "AlIraqia.iq@SD",
+      "name": "Al Iraqia",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/iraqia-general-1"
+    },
+    {
+      "id": "AlIraqiaKurdish.iq@HD",
+      "name": "Al Iraqia Kurdish",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/iraqi-kurdish"
+    },
+    {
+      "id": "AlIraqiaNews.iq@SD",
+      "name": "Al Iraqia News",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/iraqi-news"
+    },
+    {
+      "id": "AlIraqiaSport.iq@SD",
+      "name": "Al Iraqia Sport",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/iraqi-sports"
+    },
+    {
+      "id": "AlIraqiaSyriac.iq@SD",
+      "name": "Al Iraqia Syriac",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-syriac.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/syriac"
+    },
+    {
+      "id": "AlIraqiaTurkmen.iq@SD",
+      "name": "Al Iraqia Turkmen",
+      "country": "Iraq",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-turkmen.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://imn.iq/ar/channels/turkmen-1"
+    },
+    {
+      "id": "AlRasheedTV.iq@SD",
+      "name": "Al Rasheed TV",
+      "country": "Iraq",
+      "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://alrasheedmedia.com/live.html"
+    },
+    {
+      "id": "AlabbassiaTV.iq@HD",
+      "name": "Alabbassia TV",
+      "country": "Iraq",
+      "url": "https://stream.alabbassia.com/live/alabbassia/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://alabbassia.com"
+    },
+    {
+      "id": "AlawlaTV.iq@SD",
+      "name": "Alawla TV",
+      "country": "Iraq",
+      "url": "https://live.alawla.tv/hls/stream.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://alawla.tv/"
+    },
+    {
+      "id": "AlghadeerTV.iq@SD",
+      "name": "Alghadeer TV",
+      "country": "Iraq",
+      "url": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "http://alghadeertv.net/"
+    },
+    {
+      "id": "AltaghierTV.jo@SD",
+      "name": "Altaghier TV",
+      "country": "Iraq",
+      "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://altaghier.tv/البث-المباشر-قناة-التغيير-الفضائية/"
+    },
+    {
+      "id": "BeitolAbbasTVChannel.iq@SD",
+      "name": "BeitolAbbas TV Channel",
+      "country": "Iraq",
+      "url": "https://live.beitolabbas.tv/live/beitolabbastv.m3u8",
+      "health": "manifest_ok",
+      "official_page": "http://beitolabbas.tv/"
+    },
+    {
+      "id": "Channel8.iq@SD",
+      "name": "Channel8",
+      "country": "Iraq",
+      "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://channel8.com/english/"
+    },
+    {
+      "id": "IshtarTV.iq@SD",
+      "name": "Ishtar TV",
+      "country": "Iraq",
+      "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.ishtartv.com/en/about.html"
+    },
+    {
+      "id": "MahdawiounTV.iq@HD",
+      "name": "MahdawiounTV",
+      "country": "Iraq",
+      "url": "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://mahdawioun.tv/"
+    },
+    {
+      "id": "ManuChat.iq@SD",
+      "name": "Manu Chat",
+      "country": "Iraq",
+      "url": "https://vmi747311.contaboserver.net/hls/livetv.m3u8",
+      "health": "manifest_ok",
+      "official_page": "http://www.manuchat.net/"
+    },
+    {
+      "id": "MarjaeyatTVArabic.iq@SD",
+      "name": "Marjaeyat TV Arabic",
+      "country": "Iraq",
+      "url": "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://marjaeyattv.com/"
+    },
+    {
+      "id": "MarjaeyatTVEnglish.iq@SD",
+      "name": "Marjaeyat TV English",
+      "country": "Iraq",
+      "url": "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://marjaeyattv.com/"
+    },
+    {
+      "id": "PayamTV.iq@SD",
+      "name": "Payam TV",
+      "country": "Iraq",
+      "url": "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.peyam.net/"
+    },
+    {
+      "id": "RudawTV.iq@SD",
+      "name": "Rudaw TV",
+      "country": "Iraq",
+      "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://rudaw.net/"
+    },
+    {
+      "id": "SamarraTV.iq@SD",
+      "name": "Samarra TV",
+      "country": "Iraq",
+      "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "http://www.samarra.tv/"
+    },
+    {
+      "id": "ShamsTV.iq@SD",
+      "name": "Shams TV",
+      "country": "Iraq",
+      "url": "https://stream.shams.tv/hls/stream.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://shams.tv"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "url": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_900.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.france24.com/ar/live"
+    },
+    {
+      "id": "AlJazeera.qa@Arabic",
+      "name": "Al Jazeera Arabic",
+      "country": "Qatar",
+      "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.aljazeera.net/video/live"
+    },
+    {
+      "id": "AlJazeera2.qa@HD",
+      "name": "Al Jazeera 2",
+      "country": "Qatar",
+      "url": "https://live-hls-web-aja2-ll-gcp.thehlive.com/AJA2/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.aljazeera.net/video/live"
+    },
+    {
+      "id": "AlJazeeraDocumentary.qa@SD",
+      "name": "Al Jazeera Documentary",
+      "country": "Qatar",
+      "url": "https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.aljazeera.net/video/live"
+    },
+    {
+      "id": "AlJazeeraMubasher.qa@SD",
+      "name": "Al Jazeera Mubasher",
+      "country": "Qatar",
+      "url": "https://live-hls-web-ajm-ll-bp.thehlive.com/AJM/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.aljazeera.net/video/live"
+    },
+    {
+      "id": "AsharqNews.sa@SD",
+      "name": "Asharq News",
+      "country": "Saudi Arabia",
+      "url": "https://live-news.asharq.com/asharq.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://asharq.com/now/"
+    },
+    {
+      "id": "TRTArabi.tr@SD",
+      "name": "TRT Arabi",
+      "country": "Turkey",
+      "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.trtarabi.com/البث-المباشر"
+    },
+    {
+      "id": "AlArabiyaBusiness.ae@SD",
+      "name": "Al Arabiya Business",
+      "country": "UAE",
+      "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.alarabiya.net/live-stream"
+    },
+    {
+      "id": "AlArabiyaPrograms.ae@SD",
+      "name": "Al Arabiya Programs",
+      "country": "UAE",
+      "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.alarabiya.net/live-stream"
+    },
+    {
+      "id": "SkyNewsArabia.ae@HD",
+      "name": "Sky News Arabia",
+      "country": "UAE",
+      "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.skynewsarabia.com/stream"
+    },
+    {
+      "id": "SkyNewsArabia.ae@SD",
+      "name": "Sky News Arabia SD",
+      "country": "UAE",
+      "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.skynewsarabia.com/stream"
+    },
+    {
+      "id": "SkyNewsArabia.ae@SD",
+      "name": "Sky News Arabia SD",
+      "country": "UAE",
+      "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.skynewsarabia.com/stream"
+    },
+    {
+      "id": "SkyNewsArabiaVertical.ae@HD",
+      "name": "Sky News Arabia Vertical",
+      "country": "UAE",
+      "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.skynewsarabia.com/stream"
+    },
+    {
+      "id": "SkyNewsArabiaVertical.ae@SD",
+      "name": "Sky News Arabia Vertical SD",
+      "country": "UAE",
+      "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
+      "health": "manifest_ok",
+      "official_page": "https://www.skynewsarabia.com/stream"
+    }
+  ],
+  "limitations": [
+    "Manifest checks do not prove video decoding or playback in Tiviate.",
+    "Failed streams are retained as backups; geo-blocks and temporary outages vary by location.",
+    "Reviewed public broadcaster links only; not every Arabic or Iraqi channel is included.",
+    "No EPG feed is supplied. IDs are preserved for users to map an independently licensed guide.",
+    "A playlist or repository license does not license the underlying broadcasts."
+  ]
+}

@@ -1,0 +1,571 @@
+[
+  {
+    "id": "ABNsat.iq@SD",
+    "name": "ABNsat",
+    "country": "Iraq",
+    "official_page": "https://www.abnturkey.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AfaqTV.iq@SD",
+    "name": "Afaq TV",
+    "country": "Iraq",
+    "official_page": "https://www.afaq.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AfarinBaxcha.iq@SD",
+    "name": "Afarin Baxcha",
+    "country": "Iraq",
+    "official_page": "https://afarin.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AfarinTV.iq@SD",
+    "name": "Afarin TV",
+    "country": "Iraq",
+    "official_page": "https://afarin.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlIraqia.iq@SD",
+    "name": "Al Iraqia",
+    "country": "Iraq",
+    "official_page": "http://imn.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlIraqiaKurdish.iq@HD",
+    "name": "Al Iraqia Kurdish",
+    "country": "Iraq",
+    "official_page": "http://imn.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlIraqiaNews.iq@SD",
+    "name": "Al Iraqia News",
+    "country": "Iraq",
+    "official_page": "http://imn.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlIraqiaSport.iq@SD",
+    "name": "Al Iraqia Sport",
+    "country": "Iraq",
+    "official_page": "http://imn.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlJanoubTV.iq@SD",
+    "name": "Al Janoub TV",
+    "country": "Iraq",
+    "official_page": "https://aljanoub.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlRafidainTV.tr@SD",
+    "name": "Al-Rafidain TV",
+    "country": "Iraq",
+    "official_page": "https://alrafidain.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlRasheedTV.iq@SD",
+    "name": "Al Rasheed TV",
+    "country": "Iraq",
+    "official_page": "https://www.alrasheedmedia.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlSharqiya.iq@SD",
+    "name": "Al Sharqiya",
+    "country": "Iraq",
+    "official_page": "http://www.alsharqiya.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlSharqiyaNews.iq@SD",
+    "name": "Al Sharqiya News",
+    "country": "Iraq",
+    "official_page": "http://www.alsharqiya.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlAimmaTV.iq@SD",
+    "name": "Al-Aimma TV",
+    "country": "Iraq",
+    "official_page": "https://alaimma.tv/",
+    "approved_urls": [
+      "https://alaimma.tv/live/index.m3u8"
+    ],
+    "evidence": [
+      "https://alaimma.tv/ (first-party hostname)",
+      "https://alaimma.tv/live/player.html"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "AlJawadainTV.iq@SD",
+    "name": "Al-Jawadain TV",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlNaeemTV.iq@SD",
+    "name": "Al-Naeem TV",
+    "country": "Iraq",
+    "official_page": "https://www.alnaeem-tv.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AlabbassiaTV.iq@HD",
+    "name": "Alabbassia TV",
+    "country": "Iraq",
+    "official_page": "https://alabbassia.com",
+    "approved_urls": [
+      "https://stream.alabbassia.com/live/alabbassia/index.m3u8"
+    ],
+    "evidence": [
+      "https://alabbassia.com (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "AlawlaTV.iq@SD",
+    "name": "Alawla TV",
+    "country": "Iraq",
+    "official_page": "https://alawla.tv/",
+    "approved_urls": [
+      "https://live.alawla.tv/hls/stream.m3u8"
+    ],
+    "evidence": [
+      "https://alawla.tv/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "AlghadeerTV.iq@SD",
+    "name": "Alghadeer TV",
+    "country": "Iraq",
+    "official_page": "http://alghadeertv.net/",
+    "approved_urls": [
+      "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8"
+    ],
+    "evidence": [
+      "https://alghadeertv.net/"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "Alquran.iq@SD",
+    "name": "Alquran",
+    "country": "Iraq",
+    "official_page": "https://www.karbala-tv.iq/quran/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ThaqalaynTV.tr@SD",
+    "name": "Thaqalayn TV",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AmozhgaryTV.iq@SD",
+    "name": "Amozhgary TV",
+    "country": "Iraq",
+    "official_page": "https://www.amozhgary.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AnwarTV2.iq@SD",
+    "name": "Anwar TV2",
+    "country": "Iraq",
+    "official_page": "https://anwartv2.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AVAMedia.iq@HD",
+    "name": "AVA Media",
+    "country": "Iraq",
+    "official_page": "https://ava.news/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "AvarTV.iq@HD",
+    "name": "Avar TV",
+    "country": "Iraq",
+    "official_page": "https://avartv.net/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "BeitolAbbasTVChannel.iq@SD",
+    "name": "BeitolAbbas TV Channel",
+    "country": "Iraq",
+    "official_page": "http://beitolabbas.tv/",
+    "approved_urls": [
+      "https://live.beitolabbas.tv/live/beitolabbastv.m3u8"
+    ],
+    "evidence": [
+      "https://beitolabbas.tv/",
+      "https://beitolabbas.tv/ (first-party hostname)",
+      "https://beitolabbas.tv/live/"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "Channel8.iq@SD",
+    "name": "Channel8",
+    "country": "Iraq",
+    "official_page": "https://channel8.com/english/",
+    "approved_urls": [
+      "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
+    ],
+    "evidence": [
+      "https://channel8.com/english/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "DijlahTV.iq@SD",
+    "name": "Dijlah TV",
+    "country": "Iraq",
+    "official_page": "http://www.dijlah.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "EmanTv.iq@HD",
+    "name": "EmanTv",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "FarmodaTV.iq@HD",
+    "name": "FarmodaTV",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV1.iq@SD",
+    "name": "ImamHusseinTV1.iq@SD",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV2.iq@SD",
+    "name": "Imam Hussein TV 2",
+    "country": "Iraq",
+    "official_page": "https://imamhussein2.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV3.iq@SD",
+    "name": "Imam Hussein TV 3",
+    "country": "Iraq",
+    "official_page": "https://imamhussein3.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV4.iq@SD",
+    "name": "Imam Hussein TV 4",
+    "country": "Iraq",
+    "official_page": "https://imamhussein4.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV5.iq@SD",
+    "name": "Imam Hussein TV 5",
+    "country": "Iraq",
+    "official_page": "http://imamhussein.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ImamHusseinTV6.iq@SD",
+    "name": "Imam Hussein TV 6",
+    "country": "Iraq",
+    "official_page": "http://imamhussein.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "INews.iq@SD",
+    "name": "I News",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "IraqFuture.iq@SD",
+    "name": "Iraq Future",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "IshtarTV.iq@SD",
+    "name": "Ishtar TV",
+    "country": "Iraq",
+    "official_page": "https://www.ishtartv.com/en/about.html",
+    "approved_urls": [
+      "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://www.ishtartv.com/en/about.html (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "KarbalaDocumentary.iq@HD",
+    "name": "Karbala Documentary",
+    "country": "Iraq",
+    "official_page": "https://www.karbala-tv.iq/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "Kurdistan24.iq@SD",
+    "name": "Kurdistan 24",
+    "country": "Iraq",
+    "official_page": "https://www.kurdistan24.net/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "KurdistanTV.iq@SD",
+    "name": "Kurdistan TV",
+    "country": "Iraq",
+    "official_page": "https://kurdistantv.net/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "Kurdsat.iq@SD",
+    "name": "Kurdsat",
+    "country": "Iraq",
+    "official_page": "https://www.kurdsat.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "KurdsatNews.iq@SD",
+    "name": "Kurdsat News",
+    "country": "Iraq",
+    "official_page": "https://www.kurdsatnews.com/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "MahdawiounTV.iq@HD",
+    "name": "MahdawiounTV",
+    "country": "Iraq",
+    "official_page": "https://mahdawioun.tv/",
+    "approved_urls": [
+      "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://mahdawioun.tv/",
+      "https://mahdawioun.tv/ (first-party hostname)",
+      "https://mahdawioun.tv/live/"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "ManuChat.iq@SD",
+    "name": "Manu Chat",
+    "country": "Iraq",
+    "official_page": "http://www.manuchat.net/",
+    "approved_urls": [
+      "https://vmi747311.contaboserver.net/hls/livetv.m3u8"
+    ],
+    "evidence": [
+      "http://www.manuchat.net/2022/03/manu-chat-live-uses-latest-versions-of.html",
+      "https://www.manuchat.net/",
+      "https://www.manuchat.net/2022/03/manu-chat-live-uses-latest-versions-of.html"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "MarjaeyatTVArabic.iq@SD",
+    "name": "Marjaeyat TV Arabic",
+    "country": "Iraq",
+    "official_page": "https://marjaeyattv.com/",
+    "approved_urls": [
+      "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://marjaeyattv.com/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "MarjaeyatTVEnglish.iq@SD",
+    "name": "Marjaeyat TV English",
+    "country": "Iraq",
+    "official_page": "https://marjaeyattv.com/",
+    "approved_urls": [
+      "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://marjaeyattv.com/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "MarjaeyatTVPersian.iq@SD",
+    "name": "Marjaeyat TV Persian",
+    "country": "Iraq",
+    "official_page": "https://marjaeyat.tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "MBCIraq.iq@SD",
+    "name": "MBC Iraq",
+    "country": "Iraq",
+    "official_page": "https://www.mbc.net/channels/mbc-iraq",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "Mixkurdy.iq@HD",
+    "name": "Mixkurdy",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "NRTSport.iq@HD",
+    "name": "NRT Sport",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "NRTTV.iq@SD",
+    "name": "NRT TV",
+    "country": "Iraq",
+    "official_page": "https://www.nrttv.com/nrt2/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "PayamTV.iq@SD",
+    "name": "Payam TV",
+    "country": "Iraq",
+    "official_page": "https://www.peyam.net/",
+    "approved_urls": [
+      "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://www.peyam.net/live.aspx",
+      "https://www.peyam.net/live.aspx#"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "RudawTV.iq@SD",
+    "name": "Rudaw TV",
+    "country": "Iraq",
+    "official_page": "https://rudaw.net/",
+    "approved_urls": [
+      "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
+    ],
+    "evidence": [
+      "https://rudaw.net/",
+      "https://rudaw.net/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "SamarraTV.iq@SD",
+    "name": "Samarra TV",
+    "country": "Iraq",
+    "official_page": "http://www.samarra.tv/",
+    "approved_urls": [
+      "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
+      "https://samarra.tv/proxy.php/hls/main3/playlist.m3u8"
+    ],
+    "evidence": [
+      "https://samarra.tv/live",
+      "https://www.samarra.tv/ (first-party hostname)"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "ShamsTV.iq@SD",
+    "name": "Shams TV",
+    "country": "Iraq",
+    "official_page": "https://shams.tv",
+    "approved_urls": [
+      "https://stream.shams.tv/hls/stream.m3u8"
+    ],
+    "evidence": [
+      "https://shams.tv",
+      "https://shams.tv (first-party hostname)",
+      "https://shams.tv/en/live",
+      "https://shams.tv/live"
+    ],
+    "approved_prefixes": []
+  },
+  {
+    "id": "UTV.iq@SD",
+    "name": "UTV",
+    "country": "Iraq",
+    "official_page": null,
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "WaarTV.iq@SD",
+    "name": "Waar TV",
+    "country": "Iraq",
+    "official_page": "https://waarmedia.com/tv/",
+    "approved_urls": [],
+    "evidence": []
+  },
+  {
+    "id": "ZagrosTV.iq@SD",
+    "name": "Zagros TV",
+    "country": "Iraq",
+    "official_page": "https://www.zagrosnews.net/",
+    "approved_urls": [],
+    "evidence": []
+  }
+]

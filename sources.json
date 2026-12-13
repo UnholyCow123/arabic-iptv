@@ -1,0 +1,483 @@
+{
+  "sources": [
+    "https://iptv-org.github.io/iptv/regions/arab.m3u",
+    "https://iptv-org.github.io/iptv/languages/ara.m3u",
+    "https://iptv-org.github.io/iptv/countries/iq.m3u",
+    "https://iptv-org.github.io/iptv/countries/jo.m3u",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ae.m3u",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/iq.m3u",
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  ],
+  "channels": [
+    {
+      "id": "AltaghierTV.jo@SD",
+      "name": "Altaghier TV",
+      "country": "Iraq",
+      "official_page": "https://altaghier.tv/البث-المباشر-قناة-التغيير-الفضائية/",
+      "approved_prefixes": [
+        "https://jmc-live.ercdn.net/altaghier/"
+      ],
+      "approved_urls": [
+        "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8"
+      ]
+    },
+    {
+      "id": "AlJazeera.qa@Arabic",
+      "name": "Al Jazeera Arabic",
+      "country": "Qatar",
+      "official_page": "https://www.aljazeera.net/video/live",
+      "approved_prefixes": [],
+      "approved_urls": [
+        "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8"
+      ]
+    },
+    {
+      "id": "AlJazeera2.qa@HD",
+      "name": "Al Jazeera 2",
+      "country": "Qatar",
+      "official_page": "https://www.aljazeera.net/video/live",
+      "approved_prefixes": [],
+      "approved_urls": [
+        "https://live-hls-web-aja2-ll-gcp.thehlive.com/AJA2/index.m3u8"
+      ]
+    },
+    {
+      "id": "AlJazeeraMubasher.qa@SD",
+      "name": "Al Jazeera Mubasher",
+      "country": "Qatar",
+      "official_page": "https://www.aljazeera.net/video/live",
+      "approved_prefixes": [],
+      "approved_urls": [
+        "https://live-hls-web-ajm-ll-bp.thehlive.com/AJM/index.m3u8"
+      ]
+    },
+    {
+      "id": "AlJazeeraDocumentary.qa@SD",
+      "name": "Al Jazeera Documentary",
+      "country": "Qatar",
+      "official_page": "https://www.aljazeera.net/video/live",
+      "approved_prefixes": [],
+      "approved_urls": [
+        "https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8"
+      ]
+    },
+    {
+      "id": "France24.fr@Arabic",
+      "name": "France 24 Arabic",
+      "country": "France",
+      "official_page": "https://www.france24.com/ar/live",
+      "approved_prefixes": [
+        "https://live.france24.com/hls/live/2037222"
+      ]
+    },
+    {
+      "id": "SkyNewsArabia.ae@HD",
+      "name": "Sky News Arabia",
+      "country": "UAE",
+      "official_page": "https://www.skynewsarabia.com/stream",
+      "approved_prefixes": [
+        "https://live-stream.skynewsarabia.com/c-horizontal-channel/"
+      ]
+    },
+    {
+      "id": "SkyNewsArabia.ae@SD",
+      "name": "Sky News Arabia SD",
+      "country": "UAE",
+      "official_page": "https://www.skynewsarabia.com/stream",
+      "approved_prefixes": [
+        "https://stream.skynewsarabia.com/ott/",
+        "https://stream.skynewsarabia.com/hls/"
+      ]
+    },
+    {
+      "id": "SkyNewsArabiaVertical.ae@HD",
+      "name": "Sky News Arabia Vertical",
+      "country": "UAE",
+      "official_page": "https://www.skynewsarabia.com/stream",
+      "approved_prefixes": [
+        "https://live-stream.skynewsarabia.com/c-vertical-channel/"
+      ]
+    },
+    {
+      "id": "SkyNewsArabiaVertical.ae@SD",
+      "name": "Sky News Arabia Vertical SD",
+      "country": "UAE",
+      "official_page": "https://www.skynewsarabia.com/stream",
+      "approved_prefixes": [
+        "https://stream.skynewsarabia.com/vertical/"
+      ]
+    },
+    {
+      "id": "AlArabiya.ae@SD",
+      "name": "Al Arabiya",
+      "country": "UAE",
+      "official_page": "https://www.alarabiya.net/live-stream",
+      "approved_prefixes": [
+        "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/"
+      ]
+    },
+    {
+      "id": "AlArabiyaBusiness.ae@SD",
+      "name": "Al Arabiya Business",
+      "country": "UAE",
+      "official_page": "https://www.alarabiya.net/live-stream",
+      "approved_prefixes": [
+        "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/"
+      ]
+    },
+    {
+      "id": "AlArabiyaPrograms.ae@SD",
+      "name": "Al Arabiya Programs",
+      "country": "UAE",
+      "official_page": "https://www.alarabiya.net/live-stream",
+      "approved_prefixes": [
+        "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/"
+      ]
+    },
+    {
+      "id": "AlHadath.sa@SD",
+      "name": "Al Hadath",
+      "country": "Saudi Arabia",
+      "official_page": "https://www.alhadath.net/live-stream",
+      "approved_prefixes": [
+        "https://live.alarabiya.net/alarabiapublish/alhadath.smil/",
+        "https://av.alarabiya.net/alarabiapublish/alhadath.smil/"
+      ]
+    },
+    {
+      "id": "AsharqNews.sa@SD",
+      "name": "Asharq News",
+      "country": "Saudi Arabia",
+      "official_page": "https://asharq.com/now/",
+      "approved_prefixes": [
+        "https://live-news.asharq.com/"
+      ]
+    },
+    {
+      "id": "TRTArabi.tr@SD",
+      "name": "TRT Arabi",
+      "country": "Turkey",
+      "official_page": "https://www.trtarabi.com/البث-المباشر",
+      "approved_prefixes": [
+        "https://tv-trtarabi.medya.trt.com.tr/"
+      ]
+    },
+    {
+      "id": "AlAimmaTV.iq@SD",
+      "name": "Al-Aimma TV",
+      "country": "Iraq",
+      "official_page": "https://alaimma.tv/",
+      "approved_urls": [
+        "https://alaimma.tv/live/index.m3u8"
+      ],
+      "evidence": [
+        "https://alaimma.tv/ (first-party hostname)",
+        "https://alaimma.tv/live/player.html"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "AlabbassiaTV.iq@HD",
+      "name": "Alabbassia TV",
+      "country": "Iraq",
+      "official_page": "https://alabbassia.com",
+      "approved_urls": [
+        "https://stream.alabbassia.com/live/alabbassia/index.m3u8"
+      ],
+      "evidence": [
+        "https://alabbassia.com (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "AlawlaTV.iq@SD",
+      "name": "Alawla TV",
+      "country": "Iraq",
+      "official_page": "https://alawla.tv/",
+      "approved_urls": [
+        "https://live.alawla.tv/hls/stream.m3u8"
+      ],
+      "evidence": [
+        "https://alawla.tv/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "AlghadeerTV.iq@SD",
+      "name": "Alghadeer TV",
+      "country": "Iraq",
+      "official_page": "http://alghadeertv.net/",
+      "approved_urls": [
+        "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8"
+      ],
+      "evidence": [
+        "https://alghadeertv.net/"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "BeitolAbbasTVChannel.iq@SD",
+      "name": "BeitolAbbas TV Channel",
+      "country": "Iraq",
+      "official_page": "http://beitolabbas.tv/",
+      "approved_urls": [
+        "https://live.beitolabbas.tv/live/beitolabbastv.m3u8"
+      ],
+      "evidence": [
+        "https://beitolabbas.tv/",
+        "https://beitolabbas.tv/ (first-party hostname)",
+        "https://beitolabbas.tv/live/"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "Channel8.iq@SD",
+      "name": "Channel8",
+      "country": "Iraq",
+      "official_page": "https://channel8.com/english/",
+      "approved_urls": [
+        "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
+      ],
+      "evidence": [
+        "https://channel8.com/english/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "IshtarTV.iq@SD",
+      "name": "Ishtar TV",
+      "country": "Iraq",
+      "official_page": "https://www.ishtartv.com/en/about.html",
+      "approved_urls": [
+        "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://www.ishtartv.com/en/about.html (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "MahdawiounTV.iq@HD",
+      "name": "MahdawiounTV",
+      "country": "Iraq",
+      "official_page": "https://mahdawioun.tv/",
+      "approved_urls": [
+        "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://mahdawioun.tv/",
+        "https://mahdawioun.tv/ (first-party hostname)",
+        "https://mahdawioun.tv/live/"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "ManuChat.iq@SD",
+      "name": "Manu Chat",
+      "country": "Iraq",
+      "official_page": "http://www.manuchat.net/",
+      "approved_urls": [
+        "https://vmi747311.contaboserver.net/hls/livetv.m3u8"
+      ],
+      "evidence": [
+        "http://www.manuchat.net/2022/03/manu-chat-live-uses-latest-versions-of.html",
+        "https://www.manuchat.net/",
+        "https://www.manuchat.net/2022/03/manu-chat-live-uses-latest-versions-of.html"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "MarjaeyatTVArabic.iq@SD",
+      "name": "Marjaeyat TV Arabic",
+      "country": "Iraq",
+      "official_page": "https://marjaeyattv.com/",
+      "approved_urls": [
+        "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://marjaeyattv.com/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "MarjaeyatTVEnglish.iq@SD",
+      "name": "Marjaeyat TV English",
+      "country": "Iraq",
+      "official_page": "https://marjaeyattv.com/",
+      "approved_urls": [
+        "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://marjaeyattv.com/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "PayamTV.iq@SD",
+      "name": "Payam TV",
+      "country": "Iraq",
+      "official_page": "https://www.peyam.net/",
+      "approved_urls": [
+        "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://www.peyam.net/live.aspx",
+        "https://www.peyam.net/live.aspx#"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "RudawTV.iq@SD",
+      "name": "Rudaw TV",
+      "country": "Iraq",
+      "official_page": "https://rudaw.net/",
+      "approved_urls": [
+        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
+      ],
+      "evidence": [
+        "https://rudaw.net/",
+        "https://rudaw.net/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "SamarraTV.iq@SD",
+      "name": "Samarra TV",
+      "country": "Iraq",
+      "official_page": "http://www.samarra.tv/",
+      "approved_urls": [
+        "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8"
+      ],
+      "evidence": [
+        "https://samarra.tv/live",
+        "https://www.samarra.tv/ (first-party hostname)"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "ShamsTV.iq@SD",
+      "name": "Shams TV",
+      "country": "Iraq",
+      "official_page": "https://shams.tv",
+      "approved_urls": [
+        "https://stream.shams.tv/hls/stream.m3u8"
+      ],
+      "evidence": [
+        "https://shams.tv",
+        "https://shams.tv (first-party hostname)",
+        "https://shams.tv/en/live",
+        "https://shams.tv/live"
+      ],
+      "approved_prefixes": []
+    },
+    {
+      "id": "AlIraqia.iq@SD",
+      "name": "Al Iraqia",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/iraqia-general-1",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/iraqia-general-1"
+      ]
+    },
+    {
+      "id": "AlIraqiaNews.iq@SD",
+      "name": "Al Iraqia News",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/iraqi-news",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/iraqi-news"
+      ]
+    },
+    {
+      "id": "AlIraqiaKurdish.iq@HD",
+      "name": "Al Iraqia Kurdish",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/iraqi-kurdish",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/iraqi-kurdish"
+      ]
+    },
+    {
+      "id": "AlIraqiaSport.iq@SD",
+      "name": "Al Iraqia Sport",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/iraqi-sports",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/iraqi-sports"
+      ]
+    },
+    {
+      "id": "AlIraqiaSyriac.iq@SD",
+      "name": "Al Iraqia Syriac",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/syriac",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-syriac.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/syriac"
+      ]
+    },
+    {
+      "id": "AlIraqiaTurkmen.iq@SD",
+      "name": "Al Iraqia Turkmen",
+      "country": "Iraq",
+      "official_page": "https://imn.iq/ar/channels/turkmen-1",
+      "approved_urls": [
+        "https://imn-live.esite-lab.com/hls/iraqia-turkmen.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://imn.iq/ar/channels/turkmen-1"
+      ]
+    },
+    {
+      "id": "AlRasheedTV.iq@SD",
+      "name": "Al Rasheed TV",
+      "country": "Iraq",
+      "official_page": "https://alrasheedmedia.com/live.html",
+      "approved_urls": [
+        "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8"
+      ],
+      "approved_prefixes": [],
+      "evidence": [
+        "https://alrasheedmedia.com/live.html"
+      ]
+    }
+  ],
+  "required_sources": [
+    "https://iptv-org.github.io/iptv/regions/arab.m3u",
+    "https://iptv-org.github.io/iptv/languages/ara.m3u",
+    "https://iptv-org.github.io/iptv/countries/iq.m3u",
+    "https://iptv-org.github.io/iptv/countries/jo.m3u"
+  ],
+  "source_notes": {
+    "https://github.com/SaidChihabi/IPTV-Arabic-Channels": "Guide only; links to ara.m3u, no independent playlist.",
+    "https://popularplaylist.tv/countries/iraq-iptv-playlist/": "Links to the same iptv-org Iraq playlist.",
+    "https://github.com/Jasonew/iptv-org": "Search result points to the same iptv-org Iraq playlist."
+  },
+  "exclusions_notes": [
+    "Alsumaria official player uses short-lived signed URLs; omitted for permanent M3U use.",
+    "Kurdistan24 official live page embeds YouTube; no permanent direct M3U endpoint verified.",
+    "Unverified third-party restreams and IP-address streams are excluded.",
+    "Not every Iraqi broadcaster has a verified public direct stream; coverage is explicitly incomplete."
+  ]
+}
