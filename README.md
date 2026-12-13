@@ -23,6 +23,8 @@ Only identical complete URLs are removed from the all-streams playlist. For the 
 
 ## Daily refresh
 
+Al-Nahrain TV (النهرين) is manually retained in `Iraq | News`. Its official live page is https://www.alnahrain.com/pages/live and embeds `stream.alnahrain.tv`. The documented direct endpoint is checked daily; if unreachable, the entry is marked currently unavailable and the reason is recorded in `playlist-report.json`. Keeping this entry does not imply the stream currently works.
+
 GitHub Actions runs daily at 04:23 UTC and supports manual runs. It first rebuilds and checks the reviewed subset using `merge.py`, saves it as `reviewed.m3u`, then runs `update_playlists.py` to publish the full collection. Required source failures stop publication. Enable playlist refresh in your TV app too.
 
 For a local rebuild, run `python merge.py`, copy `playlist.m3u` to `reviewed.m3u`, then run `python update_playlists.py`. Python 3.12 or newer; no extra packages.

@@ -70,6 +70,23 @@ def main():
         entries = list(parse(reviewed.read_text(encoding='utf-8-sig')))
         counts['Reviewed broadcaster streams'] = len(entries)
         all_entries.extend(entries)
+    # Official live page embeds this host; the direct path is documented at
+    # github.com/ahmad-aabunaser/iptv/blob/main/arabic_channels.m3u.
+    nahrain_url = 'https://stream.alnahrain.tv/AlnahrainTV/tracks-v1/index.fmp4.m3u8'
+    try:
+        with urllib.request.urlopen(nahrain_url, timeout=15) as response:
+            if not response.read(4096).lstrip().startswith(b'#EXTM3U'):
+                raise ValueError('Response is not an HLS manifest')
+        nahrain_status = 'manifest reachable; playback not tested'
+        nahrain_name = 'Al-Nahrain TV - النهرين'
+    except Exception as error:
+        nahrain_status = 'unavailable: ' + str(error)
+        nahrain_name = 'Al-Nahrain TV - النهرين (currently unavailable)'
+    all_entries.append([
+        '#EXTINF:-1 tvg-id="AlNahrainTV.iq@SD" tvg-logo="https://www.alnahrain.com/templates/default/assets/images/black-logo.png" group-title="News",' + nahrain_name,
+        nahrain_url,
+    ])
+    counts['Al-Nahrain manual addition'] = 1
     unique_urls = {}
     for b in all_entries:
         unique_urls.setdefault(b[-1], b)
@@ -107,6 +124,7 @@ def main():
                   groups=sorted({attr(b[0], 'group-title') for b in ordered}),
                   exact_url_duplicates_removed=len(all_entries)-len(unique_urls),
                   alternate_streams=len(unique_urls)-len(channels),
+                  alnahrain_stream_status=nahrain_status,
                   duplicates_removed=len(all_entries)-len(channels),
                   playback_tested=False)
     (ROOT / 'playlist-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
