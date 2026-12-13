@@ -4,7 +4,7 @@ Use this full grouped playlist on your TV:
 
 https://raw.githubusercontent.com/UnholyCow123/arabic-iptv/main/playlist.m3u
 
-`arabic-iraq.m3u` is an identical full-playlist alias. All Iraqi and non-Iraqi entries are retained. Groups are broad categories: News, Global, Sports, Entertainment, Movies, Series, Kids, Music, Religious, Documentary, Lifestyle and Education. General or unclassified channels appear under Global. Every entry receives one unique sequential `tvg-chno` within its playlist; daily rebuilds enforce this automatically. Numbers may change when channels or groups change.
+`arabic-iraq.m3u` is an identical full-playlist alias. All Iraqi and non-Iraqi entries are retained. Groups are broad categories: News, Global, Sports, Entertainment, Movies, Series, Kids, Music, Religious, Documentary, Lifestyle and Education. General or unclassified channels appear under Global. Favorite channels use numbers 1–13 and 15–22 as specified in the user's TV photos; 14 and 23–100 stay unused. All other existing channels were shifted up by exactly 100 once. `favorite-numbers.json` records the pinned favorites, with Sharqiya News at 5; its extra stream remains above 100. `channel-numbers.json` permanently records assignments for each playlist; new channels receive the next unused number above 100. Daily refreshes preserve existing assignments, including when groups or stream URLs change. Removed channels retain their reserved number in the registry.
 
 ## Playlists
 

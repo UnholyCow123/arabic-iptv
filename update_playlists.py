@@ -39,14 +39,34 @@ def quality(block):
     return (not bool(re.search(r'offline|not 24/7', block[0], re.I)), int(m.group(1)) if m else 0)
 
 def write(name, entries):
+    registry_path = ROOT / 'channel-numbers.json'
+    registry = json.loads(registry_path.read_text(encoding='utf-8')) if registry_path.exists() else {}
+    assigned = registry.setdefault(name, {})
+    used = list(assigned.values())
+    favorites = json.loads((ROOT / 'favorite-numbers.json').read_text(encoding='utf-8'))
+    if any(not isinstance(n, int) or n < 1 or 23 <= n <= 100 for n in used) or len(used) != len(set(used)):
+        raise ValueError('Channel number registry contains invalid or duplicate numbers')
+    for identity, number in assigned.items():
+        if number <= 22 and favorites[name].get(identity) != number:
+            raise ValueError('Reserved favorite number assigned to the wrong channel')
+    next_number = max([100] + used) + 1
     numbered = []
-    for number, block in enumerate(entries, 1):
+    for block in entries:
+        identity = block[-1] if name == 'arabic-iraq-all-streams.m3u' else key(block)
+        if identity not in assigned:
+            assigned[identity] = next_number
+            next_number += 1
+        number = assigned[identity]
         header = re.sub(r'\s+(?:tvg-chno|channel-number)="[^"]*"', '', block[0])
         header = re.sub(r'^(#EXTINF:[^ ,]+)', lambda match: match[1] + f' tvg-chno="{number}"', header)
         numbered.append([header] + block[1:])
     temp = ROOT / (name + '.tmp')
+    numbered.sort(key=lambda b: int(attr(b[0], 'tvg-chno')))
     temp.write_text('#EXTM3U\n' + '\n'.join('\n'.join(b) for b in numbered) + '\n', encoding='utf-8')
     temp.replace(ROOT / name)
+    registry_temp = ROOT / 'channel-numbers.json.tmp'
+    registry_temp.write_text(json.dumps(registry, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    registry_temp.replace(registry_path)
 
 def main():
     with urllib.request.urlopen('https://iptv-org.github.io/api/channels.json', timeout=90) as response:
