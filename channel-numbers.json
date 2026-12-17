@@ -682,7 +682,16 @@
     "travelchannelemea.uk@sd": 780,
     "foodnetworkemea.us@sd": 781,
     "hgtvarabia.us@sd": 782,
-    "tlcarabia.us@sd": 783
+    "tlcarabia.us@sd": 783,
+    "lualuatv.uk@sd": 784,
+    "syriannewschannel.sy@sd": 785,
+    "tv3.dz@sd": 786,
+    "adentv.ye@sd": 787,
+    "ksasports1.sa@sd": 788,
+    "ksasports2.sa@sd": 789,
+    "ksasports3.sa@sd": 790,
+    "ksasports4.sa@sd": 791,
+    "yemenshababchannel.ye@sd": 792
   },
   "arabic-iraq.m3u": {
     "24horas.es@sd": 101,
@@ -1367,7 +1376,16 @@
     "travelchannelemea.uk@sd": 780,
     "foodnetworkemea.us@sd": 781,
     "hgtvarabia.us@sd": 782,
-    "tlcarabia.us@sd": 783
+    "tlcarabia.us@sd": 783,
+    "lualuatv.uk@sd": 784,
+    "syriannewschannel.sy@sd": 785,
+    "tv3.dz@sd": 786,
+    "adentv.ye@sd": 787,
+    "ksasports1.sa@sd": 788,
+    "ksasports2.sa@sd": 789,
+    "ksasports3.sa@sd": 790,
+    "ksasports4.sa@sd": 791,
+    "yemenshababchannel.ye@sd": 792
   },
   "arabic-iraq-all-streams.m3u": {
     "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": 101,
@@ -2069,7 +2087,23 @@
     "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8": 797,
     "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8": 798,
     "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8": 799,
-    "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8": 800
+    "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8": 800,
+    "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8": 801,
+    "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8": 802,
+    "http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8": 803,
+    "http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8": 804,
+    "https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8": 805,
+    "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8": 806,
+    "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8": 807,
+    "https://m3u8-byte.alwaysdata.net/live/9.m3u8": 808,
+    "https://m3u8-byte.alwaysdata.net/live/10.m3u8": 809,
+    "https://m3u8-byte.alwaysdata.net/live/16.m3u8": 810,
+    "https://m3u8-byte.alwaysdata.net/live/17.m3u8": 811,
+    "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8": 812,
+    "https://m3u8-byte.alwaysdata.net/live/3.m3u8": 813,
+    "https://m3u8-byte.alwaysdata.net/live/7.m3u8": 814,
+    "https://m3u8-byte.alwaysdata.net/live/6.m3u8": 815,
+    "http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8": 816
   },
   "iraq-only.m3u": {
     "alghadeertv.iq@sd": 101,

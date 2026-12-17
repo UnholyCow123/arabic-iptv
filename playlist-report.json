@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-16T15:30:21.497104+00:00",
+  "updated_utc": "2026-12-17T11:06:47.462341+00:00",
   "sources": {
-    "Arabic": 425,
+    "Arabic": 432,
     "Jordan": 20,
-    "Arab region": 610,
+    "Arab region": 619,
     "Iraq": 58,
     "Free-TV Iraqi entries": 14,
     "Reviewed broadcaster streams": 44,
     "Al-Nahrain manual addition": 1
   },
-  "total_entries": 1172,
-  "unique_streams": 696,
-  "unique_channels": 682,
+  "total_entries": 1188,
+  "unique_streams": 703,
+  "unique_channels": 689,
   "iraqi_channels": 72,
   "groups": [
     "Documentary",
@@ -27,9 +27,9 @@
     "Series",
     "Sports"
   ],
-  "exact_url_duplicates_removed": 476,
+  "exact_url_duplicates_removed": 485,
   "alternate_streams": 14,
   "alnahrain_stream_status": "unavailable: <urlopen error [Errno 111] Connection refused>",
-  "duplicates_removed": 490,
+  "duplicates_removed": 499,
   "playback_tested": false
 }
