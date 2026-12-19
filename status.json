@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T10:40:42.785716+00:00",
+  "updated_utc": "2026-12-19T10:12:13.462543+00:00",
   "channels_and_variants": 36,
   "streams": 44,
   "iraqi_channels_and_variants": 23,
@@ -326,7 +326,7 @@
       "name": "Al Jazeera Documentary",
       "country": "Qatar",
       "url": "https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8",
-      "health": "manifest_ok",
+      "health": "http_403",
       "official_page": "https://www.aljazeera.net/video/live"
     },
     {

@@ -712,7 +712,10 @@
     "alraitv.kw@sd": 810,
     "discoveryfamilymiddleeast.us@sd": 811,
     "cbcdrama.eg@sd": 812,
-    "cbcsofra.eg@sd": 813
+    "cbcsofra.eg@sd": 813,
+    "cnninternational.us@mena": 814,
+    "aictv.ye@sd": 815,
+    "alhawyah.ye@sd": 816
   },
   "arabic-iraq.m3u": {
     "24horas.es@sd": 101,
@@ -1427,7 +1430,10 @@
     "alraitv.kw@sd": 810,
     "discoveryfamilymiddleeast.us@sd": 811,
     "cbcdrama.eg@sd": 812,
-    "cbcsofra.eg@sd": 813
+    "cbcsofra.eg@sd": 813,
+    "cnninternational.us@mena": 814,
+    "aictv.ye@sd": 815,
+    "alhawyah.ye@sd": 816
   },
   "arabic-iraq-all-streams.m3u": {
     "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": 101,
@@ -2167,7 +2173,10 @@
     "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8": 835,
     "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8": 836,
     "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8": 837,
-    "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8": 838
+    "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8": 838,
+    "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8": 839,
+    "http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8": 840,
+    "http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8": 841
   },
   "iraq-only.m3u": {
     "alghadeertv.iq@sd": 101,
