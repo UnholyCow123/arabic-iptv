@@ -726,7 +726,16 @@
     "mixbelaraby.eg@sd": 824,
     "mixone.eg@sd": 825,
     "animationvideophotowebtv.fr@hd": 826,
-    "berberetv.fr@sd": 827
+    "berberetv.fr@sd": 827,
+    "telemaroc.ma@sd": 828,
+    "2mmena.ma@sd": 829,
+    "laayounetv.ma@sd": 830,
+    "tamazighttv.ma@sd": 831,
+    "tv1.dz@sd": 832,
+    "mbcaction.ae@sd": 833,
+    "aflamtv.ma@sd": 834,
+    "mbc2.ae@sd": 835,
+    "blippifriends.uk@sd": 836
   },
   "arabic-iraq.m3u": {
     "24horas.es@sd": 101,
@@ -1455,7 +1464,16 @@
     "mixbelaraby.eg@sd": 824,
     "mixone.eg@sd": 825,
     "animationvideophotowebtv.fr@hd": 826,
-    "berberetv.fr@sd": 827
+    "berberetv.fr@sd": 827,
+    "telemaroc.ma@sd": 828,
+    "2mmena.ma@sd": 829,
+    "laayounetv.ma@sd": 830,
+    "tamazighttv.ma@sd": 831,
+    "tv1.dz@sd": 832,
+    "mbcaction.ae@sd": 833,
+    "aflamtv.ma@sd": 834,
+    "mbc2.ae@sd": 835,
+    "blippifriends.uk@sd": 836
   },
   "arabic-iraq-all-streams.m3u": {
     "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": 101,
@@ -2210,7 +2228,18 @@
     "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8": 850,
     "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8": 851,
     "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8": 852,
-    "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8": 853
+    "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8": 853,
+    "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8": 854,
+    "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8": 855,
+    "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8": 856,
+    "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8": 857,
+    "http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8": 858,
+    "http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8": 859,
+    "http://185.9.2.18/chid_378/index.m3u8": 860,
+    "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8": 861,
+    "http://185.9.2.18/chid_375/index.m3u8": 862,
+    "http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8": 863,
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8": 864
   },
   "iraq-only.m3u": {
     "alghadeertv.iq@sd": 101,
