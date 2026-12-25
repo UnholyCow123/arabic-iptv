@@ -738,7 +738,17 @@
     "blippifriends.uk@sd": 836,
     "mbcplusetisalat.ae@sd": 837,
     "zeeaflam.ae@sd": 838,
-    "zeealwan.ae@sd": 839
+    "zeealwan.ae@sd": 839,
+    "arirangtv.kr@un": 840,
+    "arirangtv.kr@world": 841,
+    "alkaherawalnas.eg@sd": 842,
+    "alkaherawalnas2.eg@sd": 843,
+    "ten.eg@sd": 844,
+    "thefilipinochannel.ph@apacemea": 845,
+    "cartoonnetworkcee.uk@france": 846,
+    "theindiebeattelevision.us@hd": 847,
+    "tracechristmas.fr@sd": 848,
+    "godtv.uk@asia": 849
   },
   "arabic-iraq.m3u": {
     "24horas.es@sd": 101,
@@ -1479,7 +1489,17 @@
     "blippifriends.uk@sd": 836,
     "mbcplusetisalat.ae@sd": 837,
     "zeeaflam.ae@sd": 838,
-    "zeealwan.ae@sd": 839
+    "zeealwan.ae@sd": 839,
+    "arirangtv.kr@un": 840,
+    "arirangtv.kr@world": 841,
+    "alkaherawalnas.eg@sd": 842,
+    "alkaherawalnas2.eg@sd": 843,
+    "ten.eg@sd": 844,
+    "thefilipinochannel.ph@apacemea": 845,
+    "cartoonnetworkcee.uk@france": 846,
+    "theindiebeattelevision.us@hd": 847,
+    "tracechristmas.fr@sd": 848,
+    "godtv.uk@asia": 849
   },
   "arabic-iraq-all-streams.m3u": {
     "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": 101,
@@ -2372,7 +2392,18 @@
     "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8": 988,
     "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8": 989,
     "https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8": 990,
-    "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8": 991
+    "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8": 991,
+    "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8": 992,
+    "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8": 993,
+    "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8": 994,
+    "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8": 995,
+    "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8": 996,
+    "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8": 997,
+    "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8": 998,
+    "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8": 999,
+    "https://tv.theindiebeat.fm/hls/stream.m3u8": 1000,
+    "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8": 1001,
+    "https://cdn.pishow.tv/ott/live/1391/master.m3u8": 1002
   },
   "iraq-only.m3u": {
     "alghadeertv.iq@sd": 101,

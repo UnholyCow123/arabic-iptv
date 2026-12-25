@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T11:45:32.000943+00:00",
+  "updated_utc": "2026-12-25T11:40:35.985221+00:00",
   "channels_and_variants": 36,
   "streams": 44,
   "iraqi_channels_and_variants": 23,
@@ -86,7 +86,7 @@
       "name": "Al Iraqia News",
       "country": "Iraq",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
-      "health": "manifest_ok",
+      "health": "http_404",
       "official_page": "https://imn.iq/ar/channels/iraqi-news"
     },
     {
