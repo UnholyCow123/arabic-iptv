@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-25T11:40:37.308376+00:00",
+  "updated_utc": "2026-12-26T11:08:59.173422+00:00",
   "sources": {
-    "Arabic": 476,
+    "Arabic": 477,
     "Jordan": 20,
     "Arab region": 670,
     "Iraq": 58,
@@ -9,9 +9,9 @@
     "Reviewed broadcaster streams": 44,
     "Al-Nahrain manual addition": 1
   },
-  "total_entries": 1284,
-  "unique_streams": 754,
-  "unique_channels": 740,
+  "total_entries": 1285,
+  "unique_streams": 755,
+  "unique_channels": 741,
   "iraqi_channels": 72,
   "groups": [
     "Documentary",

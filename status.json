@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T11:40:35.985221+00:00",
+  "updated_utc": "2026-12-26T11:08:58.323815+00:00",
   "channels_and_variants": 36,
   "streams": 44,
   "iraqi_channels_and_variants": 23,
@@ -34,7 +34,6 @@
     "EmanTv.iq@HD",
     "FarmodaTV.iq@HD",
     "INews.iq@SD",
-    "ImamHusseinTV1.iq@SD",
     "ImamHusseinTV2.iq@SD",
     "ImamHusseinTV3.iq@SD",
     "ImamHusseinTV4.iq@SD",
@@ -62,7 +61,7 @@
       "name": "Al-Aimma TV",
       "country": "Iraq",
       "url": "https://alaimma.tv/live/index.m3u8",
-      "health": "URLError",
+      "health": "manifest_ok",
       "official_page": "https://alaimma.tv/"
     },
     {
@@ -86,7 +85,7 @@
       "name": "Al Iraqia News",
       "country": "Iraq",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
-      "health": "http_404",
+      "health": "manifest_ok",
       "official_page": "https://imn.iq/ar/channels/iraqi-news"
     },
     {

@@ -748,7 +748,8 @@
     "cartoonnetworkcee.uk@france": 846,
     "theindiebeattelevision.us@hd": 847,
     "tracechristmas.fr@sd": 848,
-    "godtv.uk@asia": 849
+    "godtv.uk@asia": 849,
+    "vilayettv.az@sd": 850
   },
   "arabic-iraq.m3u": {
     "24horas.es@sd": 101,
@@ -1499,7 +1500,8 @@
     "cartoonnetworkcee.uk@france": 846,
     "theindiebeattelevision.us@hd": 847,
     "tracechristmas.fr@sd": 848,
-    "godtv.uk@asia": 849
+    "godtv.uk@asia": 849,
+    "vilayettv.az@sd": 850
   },
   "arabic-iraq-all-streams.m3u": {
     "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": 101,
@@ -2403,7 +2405,26 @@
     "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8": 999,
     "https://tv.theindiebeat.fm/hls/stream.m3u8": 1000,
     "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8": 1001,
-    "https://cdn.pishow.tv/ott/live/1391/master.m3u8": 1002
+    "https://cdn.pishow.tv/ott/live/1391/master.m3u8": 1002,
+    "https://m3u8-byte.alwaysdata.net/live/4.m3u8": 1003,
+    "http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8": 1004,
+    "https://france24.lls.pbs.org/index.m3u8": 1005,
+    "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8": 1006,
+    "https://m3u8-byte.alwaysdata.net/live/2.m3u8": 1007,
+    "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8": 1008,
+    "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8": 1009,
+    "https://live.koryocdn.org/kctv/index.m3u8": 1010,
+    "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8": 1011,
+    "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8": 1012,
+    "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8": 1013,
+    "https://m3u8-byte.alwaysdata.net/live/1.m3u8": 1014,
+    "https://nl.livekadeh.com/hls2/vilayet.m3u8": 1015,
+    "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8": 1016,
+    "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8": 1017,
+    "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8": 1018,
+    "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8": 1019,
+    "http://185.9.2.18/chid_376/index.m3u8": 1020,
+    "https://m3u8-byte.alwaysdata.net/live/13.m3u8": 1021
   },
   "iraq-only.m3u": {
     "alghadeertv.iq@sd": 101,
